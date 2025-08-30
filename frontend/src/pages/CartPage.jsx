@@ -35,6 +35,7 @@ export default function CartPage() {
             name: item.product.name,
             qty: item.quantity,
             price: item.product.price,
+            description: item.product.description
           })),
           totalPrice: total,
         },
@@ -76,6 +77,7 @@ export default function CartPage() {
                 <div>
                   <h3 className="text-lg font-semibold">{item.product.name}</h3>
                   <p className="text-gray-600">Qty: {item.quantity}</p>
+                  <p className="text-gray-600">Desc: {item.product.description}</p>
                 </div>
               </div>
               <div className="text-right">

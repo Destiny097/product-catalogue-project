@@ -26,11 +26,12 @@ function App() {
           path="/" 
           element={
             <>
+              <AboutUs />
               <Hero />
               <BestSellers />
               <Collection />
               <Sustainabilty />
-              <AboutUs />
+              
             </>
           } 
         />
